@@ -24,7 +24,7 @@ A cross-platform app for tracking kitchen and grocery stock, built with React Na
 ```
 ├── App.js              # UI and CRUD logic
 ├── colors.js           # Light and dark palettes
-├── config/appwrite.js  # Appwrite client (you create this)
+├── config/appwrite.js  # Appwrite client 
 └── index.js            # Entry point
 ```
 
